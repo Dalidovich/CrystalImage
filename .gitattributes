@@ -1,0 +1,17 @@
+* text=auto
+
+*.cs text
+*.csproj text
+*.sln text
+*.ps1 text
+*.html text
+*.mjs text
+*.md text
+*.json text
+
+*.png binary
+*.jpg binary
+*.ico binary
+*.pfx binary
+*.dll binary
+*.exe binary
